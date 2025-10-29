@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    background-color: #FFFFFF; 
+    color: #333333; 
+}
+
+header {
+    background-color: #003366;
+    padding: 20px 0; 
+    text-align: center;
+}
+
+header h1 {
+    font-family: Arial, sans-serif; 
+    font-size: 58px; 
+    color: #FFFFFF;
+    letter-spacing: 15px; 
+    font-style: italic; 
+    font-weight: normal;
+    padding-top: 20px;
+}
+
+.header-image {
+    height: 180px; 
+    margin: 15px 0; 
+    background-image: url('/imagens/ChatGPT\ Image\ 29\ de\ out.\ de\ 2025\,\ 20_00_10.png');
+    background-size: cover; 
+    background-position: center; 
+}
+
+nav {
+    margin-top: 10px;
+    padding-bottom: 20px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #CCCCCC;
+    font-size: 18px;
+}
+
+.banner {
+    background-image: url('/imagens/ChatGPT\ Image\ 29\ de\ out.\ de\ 2025\,\ 20_00_10.png');
+    width: 200vh;
+    height: 100vh;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    font-size: 36px;
+    text-align: center;
+}
+
+.banner h2 {
+    color: #FFFFFF;
+    margin: 0; 
+    border-bottom: none; 
+}
+
+.services {
+    background-color: #F8F8F8;
+    padding: 40px;
+    line-height: 1.1;
+    color: #333333;
+}
+
+.services p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 24px;
+    color: #003366;
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #EEEEEE;
+    padding-bottom: 10px;
+}
+
+.team {
+    background-color: #FFFFFF;
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.team div {
+    text-align: center;
+}
+
+.team img {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 10px;
+    border: 1px solid #CCCCCC;
+}
+
+.team p {
+    font-family: "Brush Script MT", cursive;
+    font-size: 20px;
+    color: #333333;
+}
+
+.contact {
+    background-color: #EEEEEE;
+    padding: 40px;
+    color: #333333;
+}
+
+.contact input, .contact textarea {
+    display: block;
+    width: 80%;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid #003366;
+}
+
+.contact button {
+    background-color: #003366;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #333333;
+    text-align: center;
+    padding: 20px;
+    font-family: "Comic Sans MS", cursive;
+}
+
+footer a {
+    color: #CCCCCC;
+    text-decoration: none;
+    margin: 0 5px;
+}
